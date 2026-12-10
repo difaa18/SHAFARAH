@@ -1,7 +1,8 @@
-# Environment dan data rahasia
+# Environment dan konfigurasi rahasia
 .env
 .env.*
 !.env.example
+!**/.env.example
 
 # Node.js
 node_modules/
@@ -25,16 +26,15 @@ android/local.properties
 *.jks
 key.properties
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Generated iOS Flutter files
-shafarah_frontend/ios/Flutter/Generated.xcconfig
-shafarah_frontend/ios/Flutter/ephemeral/
-shafarah_frontend/ios/Flutter/flutter_export_environment.sh
+# iOS generated files
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/Info.plist.location-fragment
 
 # Sensitive configuration fragments
 *.fragment
 
-shafarah_frontend/ios/Runner/Info.plist.location-fragment
+# OS
+.DS_Store
+Thumbs.db
