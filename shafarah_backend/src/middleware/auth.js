@@ -1,0 +1,1 @@
+const jwt=require('jsonwebtoken'); module.exports=(req,res,next)=>{const h=req.headers.authorization||'';try{if(!h.startsWith('Bearer '))throw Error();req.user=jwt.verify(h.slice(7),process.env.JWT_SECRET);next()}catch{return res.status(401).json({message:'Token tidak valid atau kedaluwarsa'})}};
