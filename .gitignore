@@ -28,3 +28,13 @@ key.properties
 # OS
 .DS_Store
 Thumbs.db
+
+# Generated iOS Flutter files
+shafarah_frontend/ios/Flutter/Generated.xcconfig
+shafarah_frontend/ios/Flutter/ephemeral/
+shafarah_frontend/ios/Flutter/flutter_export_environment.sh
+
+# Sensitive configuration fragments
+*.fragment
+
+shafarah_frontend/ios/Runner/Info.plist.location-fragment
