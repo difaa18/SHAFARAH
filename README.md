@@ -11,8 +11,8 @@ Aplikasi SHAFARAH dikembangkan menggunakan Flutter sebagai teknologi frontend, N
 | Keterangan | Detail |
 |---|---|
 | Nama Aplikasi | SHAFARAH |
-| Nama Pengembang | Difaa Munaf |
-| NIM | [Isi NIM di sini] |
+| Nama Pengembang | Muhammad Difaa Ihlasulamal Munaf |
+| NIM | 24051214178 |
 | Program Studi | Sistem Informasi |
 | Universitas | Universitas Negeri Surabaya |
 | Jenis Aplikasi | Mobile Application |
