@@ -1,0 +1,30 @@
+# Environment dan data rahasia
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+coverage/
+*.log
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Android
+android/local.properties
+*.jks
+key.properties
+
+# OS
+.DS_Store
+Thumbs.db
